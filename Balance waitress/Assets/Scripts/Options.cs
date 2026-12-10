@@ -1,29 +1,39 @@
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 public class Options : MonoBehaviour
 {
-    float time = 4f;
+    public float time = 4f;
+    public bool playerInside;
     public GameObject optionsMenu;
 
     private void OnTriggerEnter(Collider other)
     {
         if(other.gameObject.tag == "Player")
         {
-            time -= Time.deltaTime;
+            playerInside = true;
         }
     }
     private void OnTriggerExit(Collider other)
     {
         if(other.gameObject.tag == "Player")
         {
-            time = 4f;
-            optionsMenu.SetActive(false);   
+            playerInside = false; 
         }
     }
 
     void Update()
     {
-        if(time <= 4)
+        if(playerInside)
+        {
+            time -= Time.deltaTime;
+        }
+        else
+        {
+            time = 4;
+            optionsMenu.SetActive(false);
+        }
+        if(time <= 0)
         {
             optionsMenu.SetActive(true);
         }

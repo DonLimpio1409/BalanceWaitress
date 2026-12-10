@@ -4,23 +4,32 @@ using Unity.VisualScripting;
 public class Exit : MonoBehaviour
 {
     float time = 4f;
+    bool playerInside;
 
     private void OnTriggerEnter(Collider other)
     {
         if(other.gameObject.tag == "Player")
         {
-            time -= Time.deltaTime;
+            playerInside = true;
         }
     }
     private void OnTriggerExit(Collider other)
     {
         if(other.gameObject.tag == "Player")
         {
-            time = 4f;
+            playerInside = false;
         }
     }
     void Update()
     {
+        if(playerInside)
+        {
+            time -= Time.deltaTime;
+        }
+        else
+        {
+            time = 4;
+        }
         if(time <= 0)
         {
             Application.Quit();
