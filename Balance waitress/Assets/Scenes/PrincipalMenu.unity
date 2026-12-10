@@ -2485,19 +2485,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4768467869439038785, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.2492504
+      value: -6.2476435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4768467869439038785, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.009157
       objectReference: {fileID: 0}
     - target: {fileID: 4768467869439038785, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.6253507
+      value: -3.6273172
       objectReference: {fileID: 0}
     - target: {fileID: 5443298540515527337, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.2492504
+      value: -6.2476435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5443298540515527337, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.009157
       objectReference: {fileID: 0}
     - target: {fileID: 5443298540515527337, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.6253507
+      value: -3.6273172
       objectReference: {fileID: 0}
     - target: {fileID: 8775638760914103225, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2539,8 +2547,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8896147091997638582, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
+      propertyPath: moveSpeed
+      value: 20
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5281192511729458643, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
