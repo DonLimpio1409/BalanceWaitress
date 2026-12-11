@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 1149129511519391130}
   serializedVersion: 2
   m_LocalRotation: {x: 0.3387673, y: 0.39720753, z: -0.16072309, w: 0.8376342}
-  m_LocalPosition: {x: -6.2476444, y: 7.009158, z: -3.6273174}
+  m_LocalPosition: {x: -6.2476435, y: 7.009157, z: -3.6273172}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -157,6 +157,7 @@ MonoBehaviour:
   currentOrientation: {x: 0, y: 0, z: 0, w: 0}
   calibrationRotation: {x: 0, y: 0, z: 0, w: 0}
   elements: 12
+  lose: 0
   loseMenu: {fileID: 0}
   JoyConManager: {fileID: 0}
   startUp: 0
@@ -307,6 +308,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8775638760914103225}
+  - component: {fileID: 3816237773267235241}
+  - component: {fileID: 650054954273475967}
   m_Layer: 0
   m_Name: PlayerD
   m_TagString: Untagged
@@ -334,6 +337,54 @@ Transform:
   - {fileID: 4038639346961295025}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &3816237773267235241
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3605426277575729477}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 1
+--- !u!65 &650054954273475967
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3605426277575729477}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.75721526, y: 1.8005458, z: 0.75406075}
+  m_Center: {x: -0.0006109476, y: 0.018146932, z: -0.0026555061}
 --- !u!1 &5281192511729458643
 GameObject:
   m_ObjectHideFlags: 0
@@ -391,8 +442,6 @@ GameObject:
   - component: {fileID: 3145273843711514059}
   - component: {fileID: 5499233212807483081}
   - component: {fileID: 1430841798490517109}
-  - component: {fileID: 3261110700751848512}
-  - component: {fileID: 3665990735943092809}
   - component: {fileID: 1042367689834927726}
   m_Layer: 0
   m_Name: Waittres
@@ -473,54 +522,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!54 &3261110700751848512
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6304067237720080611}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 90
-  m_CollisionDetection: 0
---- !u!65 &3665990735943092809
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6304067237720080611}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.023479495, y: 0.023479493, z: 0.055720523}
-  m_Center: {x: -3.6841757e-10, y: -2.7539358e-11, z: 0.017860264}
 --- !u!95 &1042367689834927726
 Animator:
   serializedVersion: 7
@@ -572,7 +573,7 @@ Transform:
   m_GameObject: {fileID: 8534367487159574426}
   serializedVersion: 2
   m_LocalRotation: {x: 0.3387673, y: 0.39720753, z: -0.16072309, w: 0.8376342}
-  m_LocalPosition: {x: -6.2476444, y: 7.009158, z: -3.6273174}
+  m_LocalPosition: {x: -6.2476435, y: 7.009157, z: -3.6273172}
   m_LocalScale: {x: 0.031001845, y: 0.031001844, z: 0.031001845}
   m_ConstrainProportionsScale: 0
   m_Children: []

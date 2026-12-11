@@ -2043,6 +2043,38 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1921562710}
   m_CullTransparentMesh: 1
+--- !u!1 &1977618750 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1629965453528259817, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
+  m_PrefabInstance: {fileID: 7969601328003492455}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &1977618754
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977618750}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &1979950803
 GameObject:
   m_ObjectHideFlags: 0
@@ -2483,30 +2515,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: PlayerD
       objectReference: {fileID: 0}
-    - target: {fileID: 4768467869439038785, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -6.2476435
-      objectReference: {fileID: 0}
-    - target: {fileID: 4768467869439038785, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 7.009157
-      objectReference: {fileID: 0}
-    - target: {fileID: 4768467869439038785, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -3.6273172
-      objectReference: {fileID: 0}
-    - target: {fileID: 5443298540515527337, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -6.2476435
-      objectReference: {fileID: 0}
-    - target: {fileID: 5443298540515527337, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 7.009157
-      objectReference: {fileID: 0}
-    - target: {fileID: 5443298540515527337, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -3.6273172
-      objectReference: {fileID: 0}
     - target: {fileID: 8775638760914103225, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.05
@@ -2547,15 +2555,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8896147091997638582, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
-      propertyPath: moveSpeed
-      value: 20
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 5281192511729458643, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1629965453528259817, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1977618754}
   m_SourcePrefab: {fileID: 100100000, guid: 0c4afc307c5731741b43a4ef58a2958d, type: 3}
 --- !u!1001 &9157552852762475386
 PrefabInstance:
